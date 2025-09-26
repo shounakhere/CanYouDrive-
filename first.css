@@ -1,0 +1,9 @@
+body {
+    background-color: yellow;
+
+}
+
+.heading {
+    text-align: center; /* Center the heading */
+    padding: 20px 0; /* Add spacing */
+}
